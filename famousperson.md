@@ -1,6 +1,6 @@
 # Marie Curie
 
-![Marie Curie](https://upload.wikimedia.org/wikipedia/commons/6/6f/Marie_Curie_c1920.jpg)
+![Marie Curie](mariecurie.jpg)
 
 Marie Curie (1867–1934) była polsko-francuską fizyczką i chemiczką, pionierką w badaniach nad promieniotwórczością. Była pierwszą kobietą, która otrzymała Nagrodę Nobla, a także pierwszą osobą, która zdobyła ją dwukrotnie, w różnych dziedzinach – fizyce (1903) i chemii (1911). Jej badania nad radą i polonem położyły fundamenty pod rozwój fizyki jądrowej i medycyny, w tym terapii promieniowaniem.
 
@@ -18,3 +18,4 @@ Curie była również pierwszą kobietą, która wykładała na Uniwersytecie So
 For more detailed information:
 - [Marie Curie - Wikipedia](https://pl.wikipedia.org/wiki/Marie_Curie)
 - [Marie Curie Biography - Nobel Prize](https://www.nobelprize.org/prizes/physics/1903/curie/facts/)
+
